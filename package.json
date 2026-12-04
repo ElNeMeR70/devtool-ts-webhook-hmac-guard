@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-webhook-hmac-guard",
+  "version": "1.0.0",
+  "description": "Timing-Safe Webhook HMAC-SHA256 Signer & Verifier",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-webhook-hmac-guard": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-webhook-hmac-guard"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
